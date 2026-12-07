@@ -272,9 +272,9 @@ checksum = "90ed8c1e510134f979dbc4f070f87d4313098b704861a105fe34231c70a3901c"
 
 [[package]]
 name = "melior"
-version = "0.30.0"
+version = "0.30.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6a13323eecac367a55cdd6e17a88cb217f056fa6348780585e757df2d46a0476"
+checksum = "d30398db66a2b3f83b8b0f4f5e822eb9033c8bc6d68b457afe235de558186c86"
 dependencies = [
  "melior-macro",
  "mlir-sys",
@@ -282,9 +282,9 @@ dependencies = [
 
 [[package]]
 name = "melior-macro"
-version = "0.30.0"
+version = "0.30.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "444b0e91689009d7f9eed025ca5fb083536cfd8e1bd42b2f2d0a09cfea5ff461"
+checksum = "11a3c89261f4983cbdc68e3ce543e10ef6ae5a55f48b84f9b8bf40162be206df"
 dependencies = [
  "comrak",
  "convert_case",
