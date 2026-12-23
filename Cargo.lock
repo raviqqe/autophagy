@@ -272,19 +272,20 @@ checksum = "90ed8c1e510134f979dbc4f070f87d4313098b704861a105fe34231c70a3901c"
 
 [[package]]
 name = "melior"
-version = "0.30.3"
+version = "0.30.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4cc073aeb51ba668cee146588c6e31851245c632e162c274b97e894a9e9808f9"
+checksum = "3f6e5d72758d330ea06ad2b733c0d9dcfca35058b74b11ebceb761b48bd4073f"
 dependencies = [
  "melior-macro",
  "mlir-sys",
+ "thiserror",
 ]
 
 [[package]]
 name = "melior-macro"
-version = "0.30.3"
+version = "0.30.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "11a3c89261f4983cbdc68e3ce543e10ef6ae5a55f48b84f9b8bf40162be206df"
+checksum = "2d646d8ce40b31a0fd4e0fbc06883d98e0ea1b685106a9b7fd5be49160b5e94d"
 dependencies = [
  "comrak",
  "convert_case",
@@ -293,6 +294,7 @@ dependencies = [
  "regex",
  "syn 3.0.10",
  "tblgen",
+ "thiserror",
  "unindent",
 ]
 
@@ -551,22 +553,22 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.17"
+version = "2.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f63587ca0f12b72a0600bcba1d40081f830876000bb46dd2337a3051618f4fc8"
+checksum = "9db61b622b9f55b89547fe01fd3aa62b9a706d134861ddb1756ee1ddab6749e2"
 dependencies = [
  "thiserror-impl",
 ]
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.17"
+version = "2.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3ff15c8ecd7de3849db632e14d18d2571fa09dfc5ed93479bc4485c7a517c913"
+checksum = "647b465dac7ed29b9fc76840e98499e8923b0a8f4c559590c8a5aead4a78422b"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 2.0.119",
+ "syn 3.0.10",
 ]
 
 [[package]]
