@@ -272,9 +272,9 @@ checksum = "90ed8c1e510134f979dbc4f070f87d4313098b704861a105fe34231c70a3901c"
 
 [[package]]
 name = "melior"
-version = "0.30.5"
+version = "0.30.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3f6e5d72758d330ea06ad2b733c0d9dcfca35058b74b11ebceb761b48bd4073f"
+checksum = "543e9804fd0437bfca6b0204b7f3859d340b8d6a27bfcd2ab54c2dc2555f5a41"
 dependencies = [
  "melior-macro",
  "mlir-sys",
